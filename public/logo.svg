@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 220" fill="none">
+  <path d="M40 95 L130 40 L220 95" stroke="#C9A36B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="52" y="72" width="14" height="14" stroke="#C9A36B" stroke-width="2.5" fill="none"/>
+  <rect x="168" y="70" width="10" height="10" fill="#C9A36B"/>
+  <rect x="178" y="52" width="6" height="20" fill="#C9A36B"/>
+  <text x="60" y="168" font-family="Fraunces, 'Times New Roman', serif" font-size="92" font-weight="500" fill="#1F2A33" letter-spacing="-2">H</text>
+  <text x="108" y="168" font-family="Fraunces, 'Times New Roman', serif" font-size="92" font-style="italic" font-weight="500" fill="#C9A36B">&amp;</text>
+  <text x="158" y="168" font-family="Fraunces, 'Times New Roman', serif" font-size="92" font-weight="500" fill="#1F2A33" letter-spacing="-2">O</text>
+  <line x1="70" y1="188" x2="106" y2="188" stroke="#C9A36B" stroke-width="1.5"/>
+  <text x="112" y="193" font-family="Fraunces, 'Times New Roman', serif" font-size="18" font-weight="500" fill="#C9A36B" letter-spacing="3">IMMO</text>
+  <line x1="162" y1="188" x2="198" y2="188" stroke="#C9A36B" stroke-width="1.5"/>
+  <text x="56" y="211" font-family="Manrope, sans-serif" font-size="10" font-weight="500" fill="#1F2A33" letter-spacing="2.5">VERKAUF &amp; VERMIETUNG</text>
+</svg>
